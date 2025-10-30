@@ -29,7 +29,7 @@
     - 대신 단순 감탄사, 이모티콘 중심의 문장만 제거
         - 추가 필터링 진행
         
-        ```mermaid
+        ```python
         conditional = [
             "굿갬성", "멋짐", "아름다운", "놀랍다 ♥️", "놀랍다 👏…", "놀라운",
             "놀랍습니다 👏.…", "놀랍습니다 👏", "추천!!", "놀랍다", "멋진", "멋진 경험"
@@ -128,7 +128,7 @@
 
 ### (2) Topic Hierarchy
 
-![image 2.png](BERTopic%20%EA%B8%B0%EB%B0%98%20%EB%A6%AC%EB%B7%B0%20%EC%A3%BC%EC%A0%9C%C2%B7%EA%B0%90%EC%84%B1%20%EB%B6%84%EC%84%9D%20%EB%B3%B4%EA%B3%A0%EC%84%9C%2029260be0a56580629062c082036d68ce/image_2.png)
+![image 2.png](images/image_2.png)
 
 - 상위 개념: **전시 관람 경험**
 - 하위 토픽:
@@ -140,7 +140,7 @@
 
 ### (3) Topic Barchart
 
-![image.png](BERTopic%20%EA%B8%B0%EB%B0%98%20%EB%A6%AC%EB%B7%B0%20%EC%A3%BC%EC%A0%9C%C2%B7%EA%B0%90%EC%84%B1%20%EB%B6%84%EC%84%9D%20%EB%B3%B4%EA%B3%A0%EC%84%9C%2029260be0a56580629062c082036d68ce/image.png)
+![image.png](images/image.png)
 
 - Topic 0~2: “빛, 전시, 감동” / “사진, 포토존” / “가격, 대기”
 - 상위 3개가 전체 리뷰의 **53%**를 차지함.
@@ -150,7 +150,7 @@
 
 ### (4) Topic × Rating Heatmap
 
-![image 3.png](BERTopic%20%EA%B8%B0%EB%B0%98%20%EB%A6%AC%EB%B7%B0%20%EC%A3%BC%EC%A0%9C%C2%B7%EA%B0%90%EC%84%B1%20%EB%B6%84%EC%84%9D%20%EB%B3%B4%EA%B3%A0%EC%84%9C%2029260be0a56580629062c082036d68ce/image_3.png)
+![image 3.png](images/image_3.png)
 
 ### A. Count 기준
 
